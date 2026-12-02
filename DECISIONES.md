@@ -41,3 +41,21 @@
 - https://xeinkauf.de/xrechnung/: versión preliminar en septiembre de 2026 y versión final prevista a principios de la primavera de 2027 (**anunciado**).
 
 **Fuera de la página:** las fechas de Polonia (KSeF) no se verificaron y no se usan.
+
+## 2026-12-02 · Precios aprobados y Creem
+
+- **Precios aprobados por delegación**: Jeremy delegó la aprobación en el chat el 2026-12-02 («sé tú el juez»). Se aprueban los precios ya publicados; se revisan tras el primer cliente real con horas medidas.
+- Productos creados en Creem (merchant of record, tienda Jeiperd, modo live, categoría fiscal «Digital goods or service»). Solo productos de precio fijo; lo que es «desde» o a medida sigue por presupuesto.
+- Los productos «50% deposit» se cobran dos veces: al firmar y al entregar (el mismo enlace sirve para ambos pagos).
+- La página muestra una sección «Contratar / Buy» generada por `scripts/creem.py` a partir de `negocio/creem-links.json`.
+
+| Producto | Precio | Enlace de pago |
+|---|---|---|
+| Factur-X/XRechnung integration · Essential · 50% deposit | US$750 | https://www.creem.io/payment/prod_6CdLkC7EVCDQvh8gEVMTxu |
+| Factur-X/XRechnung integration · Standard · 50% deposit | US$1,250 | https://www.creem.io/payment/prod_18Pk2PFRlbkzoj2PIBTzUO |
+| Factur-X/XRechnung integration · Complete · 50% deposit | US$2,000 | https://www.creem.io/payment/prod_EZDaPwmi4igv4eJljXdTK |
+| Inbound invoice automation add-on | US$1,000 | https://www.creem.io/payment/prod_4rcpXDVMMrskMD9h2Yn82k |
+| E-invoicing maintenance · Basic | US$150/mes | https://www.creem.io/payment/prod_6eSWtmk1frVICZ9KdH2kps |
+| E-invoicing maintenance · Standard | US$250/mes | https://www.creem.io/payment/prod_qtu5mmLg9E3nuP02H2srV |
+| E-invoicing maintenance · Complete | US$400/mes | https://www.creem.io/payment/prod_7IlhZ2TqUsndYDbtgDLyOg |
+

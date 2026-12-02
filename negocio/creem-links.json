@@ -1,0 +1,44 @@
+[
+  {
+    "nombre": "Factur-X/XRechnung integration · Essential · 50% deposit",
+    "precio": 750,
+    "tipo": "unico",
+    "url": "https://www.creem.io/payment/prod_6CdLkC7EVCDQvh8gEVMTxu"
+  },
+  {
+    "nombre": "Factur-X/XRechnung integration · Standard · 50% deposit",
+    "precio": 1250,
+    "tipo": "unico",
+    "url": "https://www.creem.io/payment/prod_18Pk2PFRlbkzoj2PIBTzUO"
+  },
+  {
+    "nombre": "Factur-X/XRechnung integration · Complete · 50% deposit",
+    "precio": 2000,
+    "tipo": "unico",
+    "url": "https://www.creem.io/payment/prod_EZDaPwmi4igv4eJljXdTK"
+  },
+  {
+    "nombre": "Inbound invoice automation add-on",
+    "precio": 1000,
+    "tipo": "unico",
+    "url": "https://www.creem.io/payment/prod_4rcpXDVMMrskMD9h2Yn82k"
+  },
+  {
+    "nombre": "E-invoicing maintenance · Basic",
+    "precio": 150,
+    "tipo": "mensual",
+    "url": "https://www.creem.io/payment/prod_6eSWtmk1frVICZ9KdH2kps"
+  },
+  {
+    "nombre": "E-invoicing maintenance · Standard",
+    "precio": 250,
+    "tipo": "mensual",
+    "url": "https://www.creem.io/payment/prod_qtu5mmLg9E3nuP02H2srV"
+  },
+  {
+    "nombre": "E-invoicing maintenance · Complete",
+    "precio": 400,
+    "tipo": "mensual",
+    "url": "https://www.creem.io/payment/prod_7IlhZ2TqUsndYDbtgDLyOg"
+  }
+]
