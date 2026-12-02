@@ -1,0 +1,85 @@
+{
+ "axe": {
+  "/es/factura-electronica/ light": [],
+  "/e-invoicing/ light": [],
+  "/es/factura-electronica/ dark": [],
+  "/e-invoicing/ dark": []
+ },
+ "movil_sin_scroll_horizontal /es/factura-electronica/": true,
+ "movil_sin_scroll_horizontal /e-invoicing/": true,
+ "movil_sin_scroll_horizontal /": true,
+ "movil_sin_scroll_horizontal /es/": true,
+ "calculadora": {
+  "inicial": {
+   "nivel": "Esencial",
+   "precio": "US$1.500",
+   "dias": "7 días hábiles",
+   "mant": "US$150 al mes"
+  },
+  "casos": [
+   {
+    "entrada": [
+     "ambos",
+     "stripe",
+     "300",
+     "no",
+     "no",
+     "no"
+    ],
+    "pagina": {
+     "nivel": "Estándar",
+     "precio": "US$2.500",
+     "dias": "12 días hábiles",
+     "mant": "US$150 al mes"
+    },
+    "python": {
+     "nivel": "estandar",
+     "precio": 2500,
+     "dias": 12,
+     "mantenimiento": 150
+    },
+    "igual": true
+   },
+   {
+    "entrada": [
+     "xrechnung",
+     "erp",
+     "8000",
+     "si",
+     "si",
+     "si"
+    ],
+    "pagina": {
+     "nivel": "Completo",
+     "precio": "US$5.000",
+     "dias": "23 días hábiles",
+     "mant": "US$400 al mes"
+    },
+    "python": {
+     "nivel": "completo",
+     "precio": 5000,
+     "dias": 23,
+     "mantenimiento": 400
+    },
+    "igual": true
+   }
+  ]
+ },
+ "linea": {
+  "hitos": 10,
+  "hoy": 1,
+  "pasados": 3,
+  "enlaces_oficiales": 9
+ },
+ "archivos": {
+  "/docs/CUESTIONARIO.md": true,
+  "/docs/CONTRATO.md": true,
+  "/docs/COMPARATIVA.md": true,
+  "/docs/ALIANZAS.md": true,
+  "/docs/METRICAS.md": true,
+  "/og.png": true,
+  "/sitemap.xml": true
+ },
+ "errores_js": [],
+ "axe_total": 0
+}

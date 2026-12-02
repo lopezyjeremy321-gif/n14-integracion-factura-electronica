@@ -1,0 +1,21 @@
+{
+ "fecha": "2026-12-02",
+ "corpus_oficial": [
+  99,
+  99
+ ],
+ "errores_sembrados": [
+  30,
+  30,
+  28
+ ],
+ "conversiones": [
+  12,
+  12
+ ],
+ "factur_x": [
+  6,
+  6
+ ],
+ "fuente": "https://github.com/lopezyjeremy321-gif/pp09-api-factur-x/blob/main/verificacion/evaluacion.json"
+}

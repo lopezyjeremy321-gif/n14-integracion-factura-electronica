@@ -1,0 +1,2 @@
+fecha,empresa,tipo,pais_clientes,sistema_facturacion,fuente_publica_url,contacto_generico,canal,etapa,proximo_paso,opt_out,notas
+2026-12-02,Ejemplo SaaS (demo),saas,DE;FR,stripe,https://ejemplo.example/precios,billing@ejemplo.example,correo,prospecto,"esperar aprobación de Jeremy",no,"fila de ejemplo ficticia: borrar al empezar"

@@ -1,0 +1,93 @@
+{
+ "fecha": "2026-12-02",
+ "calculadora": {
+  "inicial": {
+   "nivel": "Esencial",
+   "precio": "US$1.500",
+   "dias": "7 días hábiles",
+   "mant": "US$150 al mes"
+  },
+  "casos": [
+   {
+    "entrada": [
+     "ambos",
+     "stripe",
+     "300",
+     "no",
+     "no",
+     "no"
+    ],
+    "pagina": {
+     "nivel": "Estándar",
+     "precio": "US$2.500",
+     "dias": "12 días hábiles",
+     "mant": "US$150 al mes"
+    },
+    "python": {
+     "nivel": "estandar",
+     "precio": 2500,
+     "dias": 12,
+     "mantenimiento": 150
+    },
+    "igual": true
+   },
+   {
+    "entrada": [
+     "xrechnung",
+     "erp",
+     "8000",
+     "si",
+     "si",
+     "si"
+    ],
+    "pagina": {
+     "nivel": "Completo",
+     "precio": "US$5.000",
+     "dias": "23 días hábiles",
+     "mant": "US$400 al mes"
+    },
+    "python": {
+     "nivel": "completo",
+     "precio": 5000,
+     "dias": 23,
+     "mantenimiento": 400
+    },
+    "igual": true
+   }
+  ]
+ },
+ "linea_de_tiempo": {
+  "hitos": 10,
+  "hoy": 1,
+  "pasados": 3,
+  "enlaces_oficiales": 9
+ },
+ "axe_violaciones_total": 0,
+ "paginas_x_modos": 4,
+ "errores_js": 0,
+ "movil_sin_scroll_horizontal": true,
+ "archivos": {
+  "/docs/CUESTIONARIO.md": true,
+  "/docs/CONTRATO.md": true,
+  "/docs/COMPARATIVA.md": true,
+  "/docs/ALIANZAS.md": true,
+  "/docs/METRICAS.md": true,
+  "/og.png": true,
+  "/sitemap.xml": true
+ },
+ "pruebas": {
+  "ejecutadas": 10,
+  "ok": true,
+  "saltadas": 0
+ },
+ "criterios": {
+  "calculadora_empieza_en_esencial": true,
+  "calculadora_igual_que_python": true,
+  "linea_con_hoy_y_todos_los_hitos": true,
+  "documentos_servidos": true,
+  "axe_0": true,
+  "movil_ok": true,
+  "sin_errores_js": true,
+  "pruebas_ok": true
+ }
+}
