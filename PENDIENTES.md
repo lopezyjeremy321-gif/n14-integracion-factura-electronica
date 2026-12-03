@@ -8,4 +8,4 @@
 - [ ] Decidir si desplegar la API de P9 en un servidor (cuenta en Render, Fly.io o similar) para tener una demo en vivo.
 - [ ] Confirmar los datos marcados «a confirmar»: formatos que acepta Alemania según el BMF, Factur-X en los textos oficiales franceses, Peppol en Bélgica y la convalidación del RDL 43/2026.
 - [ ] KPI a 90 días desde la aprobación: 2 aliados o 2 proyectos (`negocio/METRICAS.md`).
-- [ ] Activar CI: mover `docs/ci/pruebas.yml` a `.github/workflows/` (el token no tiene el permiso `workflow`).
+- [x] Activar CI: mover `docs/ci/pruebas.yml` a `.github/workflows/` (el token no tiene el permiso `workflow`). — **Hecho 2026-12-03**: workflow en `.github/workflows/`, primera ejecución en verde.
