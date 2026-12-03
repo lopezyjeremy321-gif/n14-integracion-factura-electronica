@@ -1,0 +1,13 @@
+# XRechnung and Factur-X integration for SaaS, fixed price
+
+> I connect Stripe, WooCommerce, your ERP or own code to issue XRechnung and Factur-X invoices validated with official EN 16931 rules. From US$1,500.
+
+## Pages
+- [XRechnung and Factur-X integration for SaaS, fixed price](https://n14-integracion-factura-electronica.vercel.app/e-invoicing/): I connect Stripe, WooCommerce, your ERP or own code to issue XRechnung and Factur-X invoices validated with official EN 16931 rules. From US$1,500.
+- [Integración XRechnung y Factur-X para SaaS, precio cerrado](https://n14-integracion-factura-electronica.vercel.app/es/factura-electronica/): Conecto Stripe, WooCommerce, su ERP o código propio para emitir facturas XRechnung y Factur-X validadas con las reglas oficiales EN 16931. Desde US$1.500.
+
+## About
+- Built and operated by Jeiperd Solutions (Jeremy López, Dominican Republic). All services and case studies: https://jeiperd-servicios.vercel.app/all-services/
+- Contact: jeremy@jeiperdservices.com
+
+<!-- generado por scripts/seo.py -->
