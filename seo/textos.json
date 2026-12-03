@@ -1,0 +1,18 @@
+{
+  "/e-invoicing/": {
+    "title": "XRechnung and Factur-X integration for SaaS, fixed price",
+    "description": "I connect Stripe, WooCommerce, your ERP or own code to issue XRechnung and Factur-X invoices validated with official EN 16931 rules. From US$1,500."
+  },
+  "/es/factura-electronica/": {
+    "title": "Integración XRechnung y Factur-X para SaaS, precio cerrado",
+    "description": "Conecto Stripe, WooCommerce, su ERP o código propio para emitir facturas XRechnung y Factur-X validadas con las reglas oficiales EN 16931. Desde US$1.500."
+  },
+  "/": {
+    "title": "XRechnung and Factur-X integration for SaaS, fixed price",
+    "description": "I connect Stripe, WooCommerce, your ERP or own code to issue XRechnung and Factur-X invoices validated with official EN 16931 rules. From US$1,500."
+  },
+  "/es/": {
+    "title": "Integración XRechnung y Factur-X para SaaS, precio cerrado",
+    "description": "Conecto Stripe, WooCommerce, su ERP o código propio para emitir facturas XRechnung y Factur-X validadas con las reglas oficiales EN 16931. Desde US$1.500."
+  }
+}
