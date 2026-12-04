@@ -48,9 +48,9 @@ T = {
     "es": {"path": "/es/factura-electronica/", "other": "/e-invoicing/", "ol": "English", "lo": "en",
            "title": "Integración de factura electrónica Factur-X y XRechnung para software y SaaS",
            "desc": "Conecto su facturación (Stripe, WooCommerce, ERP o código propio) para emitir XRechnung y Factur-X válidos, comprobados con las reglas oficiales de CEN y KoSIT. Precio cerrado, plazos verificados en fuentes oficiales.",
-           "skip": "Saltar al contenido", "tag": "N14 · Factura electrónica UE",
-           "h1": "Sus clientes de Alemania y Francia van a pedirle factura electrónica. Yo la integro en su software.",
-           "hero": "Para equipos SaaS y de software que facturan a empresas alemanas o francesas: genero XRechnung o Factur-X desde su facturación actual, los valido con las reglas oficiales antes de emitir y, si lo necesita, los conecto con el proveedor de envío que usted elija. Precio cerrado.",
+           "skip": "Saltar al contenido", "tag": "Jeremy López · Jeiperd Solutions",
+           "h1": "Integración de factura electrónica XRechnung y Factur-X para SaaS y software",
+           "hero": "Sus clientes de Alemania y Francia van a pedirle factura electrónica. Para equipos SaaS y de software que facturan a empresas alemanas o francesas: genero XRechnung o Factur-X desde su facturación actual, los valido con las reglas oficiales antes de emitir y, si lo necesita, los conecto con el proveedor de envío que usted elija. Precio cerrado.",
            "cta": "Calcule su alcance", "cta2": "Agenda 15 minutos", "hoy": "hoy", "conf": "confirmado", "anun": "anunciado", "pend": "a confirmar",
            "linea_h": "Plazos, con su estado de verificación", "linea_n": "«Confirmado» = leído en la fuente oficial el 2 dic 2026. No es asesoría legal ni fiscal.",
            "quien_h": "Para quién es", "quien": [("SaaS en Stripe que factura a empresas alemanas", "Sus clientes por encima de 800.000 € emiten factura electrónica desde 2027 y empiezan a pedir XRechnung o ZUGFeRD a sus proveedores."),
@@ -63,7 +63,7 @@ T = {
                                                     "Entregar código, informe de pruebas y guía de operación en su repositorio"],
            "nohago": ["Asesoría fiscal: su asesor decide tipos de IVA, exenciones e inversión del sujeto pasivo", "Ser plataforma autorizada en Francia, punto de acceso Peppol o software Verifactu",
                       "Prometer que su empresa cumple toda la normativa: entrego documentos que pasan la validación técnica oficial vigente", "Tocar producción sin un entorno de pruebas aprobado antes"],
-           "prueba_h": "La prueba técnica, con cifras reales", "prueba_p": "Antes de venderlo lo construí y lo medí con los ejemplos oficiales y con errores sembrados a propósito:",
+           "prueba_h": "La prueba técnica, con cifras medidas", "prueba_p": "Antes de venderlo lo construí y lo medí con los ejemplos oficiales y con errores sembrados a propósito:",
            "c1": "ejemplos oficiales CEN y KoSIT aceptados", "c2": "errores sembrados detectados con su regla", "c3": "conversiones CII ↔ UBL sin pérdida", "c4": "PDF Factur-X que pasan veraPDF PDF/A-3b",
            "prueba_l": "Ver la API y los resultados (P9)",
            "cfg_h": "Calcule su alcance", "cfg_p": "Seis preguntas y verá el nivel, el precio y el plazo. No se envía nada: el botón abre un correo con sus respuestas, que sirven de base para el diagnóstico de 30 minutos.",
@@ -89,9 +89,9 @@ T = {
     "en": {"path": "/e-invoicing/", "other": "/es/factura-electronica/", "ol": "Español", "lo": "es",
            "title": "Factur-X and XRechnung e-invoicing integration for software and SaaS",
            "desc": "I connect your billing (Stripe, WooCommerce, ERP or your own code) so it issues valid XRechnung and Factur-X invoices, checked with the official CEN and KoSIT rules. Fixed price, deadlines checked against official sources.",
-           "skip": "Skip to content", "tag": "N14 · EU e-invoicing",
-           "h1": "Your customers in Germany and France will ask you for e-invoices. I build them into your software.",
-           "hero": "For SaaS and software teams that invoice German or French businesses: I generate XRechnung or Factur-X from your current billing, validate them with the official rules before they go out and, if you need it, connect them to the transmission provider you choose. Fixed price.",
+           "skip": "Skip to content", "tag": "Jeremy López · Jeiperd Solutions",
+           "h1": "XRechnung and Factur-X e-invoicing integration for SaaS and software",
+           "hero": "Your customers in Germany and France will ask you for e-invoices. For SaaS and software teams that invoice German or French businesses: I generate XRechnung or Factur-X from your current billing, validate them with the official rules before they go out and, if you need it, connect them to the transmission provider you choose. Fixed price.",
            "cta": "Scope your project", "cta2": "Book 15 minutes", "hoy": "today", "conf": "confirmed", "anun": "announced", "pend": "to confirm",
            "linea_h": "Deadlines, with how sure we are", "linea_n": "“Confirmed” = read on the official source on 2 Dec 2026. Not legal or tax advice.",
            "quien_h": "Who it is for", "quien": [("A SaaS on Stripe invoicing German businesses", "Customers above EUR 800,000 turnover must issue e-invoices from 2027 and are starting to ask their suppliers for XRechnung or ZUGFeRD."),
@@ -104,7 +104,7 @@ T = {
                                                     "Deliver code, a test report and an operations guide in your repository"],
            "nohago": ["Tax advice: your adviser decides VAT rates, exemptions and reverse charge", "Act as a French approved platform, a Peppol access point or Verifactu software",
                       "Promise your company meets every regulation: I deliver documents that pass the official technical validation in force", "Touch production without an approved test environment first"],
-           "prueba_h": "The technical proof, with real numbers", "prueba_p": "Before selling it I built it and measured it against the official examples and deliberately seeded errors:",
+           "prueba_h": "The technical proof, with measured numbers", "prueba_p": "Before selling it I built it and measured it against the official examples and deliberately seeded errors:",
            "c1": "official CEN and KoSIT examples accepted", "c2": "seeded errors caught with the right rule", "c3": "lossless CII ↔ UBL conversions", "c4": "Factur-X PDFs passing veraPDF PDF/A-3b",
            "prueba_l": "See the API and the results (P9)",
            "cfg_h": "Scope your project", "cfg_p": "Six questions and you'll see the tier, price and timeline. Nothing is sent: the button opens an email with your answers, the starting point for the 30-minute diagnostic.",
@@ -180,9 +180,9 @@ def page(lang: str) -> str:
 <section aria-labelledby="h-quien"><h2 id="h-quien">{t["quien_h"]}</h2><div class="tarjetas">{quien}</div></section>
 <section aria-labelledby="h-hago"><h2 id="h-hago">{t["hago_h"]}</h2><ul class="si">{"".join(f"<li>{E(x)}</li>" for x in t["hago"])}</ul><ul class="no">{"".join(f"<li>{E(x)}</li>" for x in t["nohago"])}</ul></section>
 <section aria-labelledby="h-prueba"><h2 id="h-prueba">{t["prueba_h"]}</h2><p class="lead">{E(t["prueba_p"])}</p><div class="cifras">{cifras}</div>
-<p><a class="cta" href="{P9}{"/es/" if es else "/"}">{t["prueba_l"]}</a></p></section>
+<p><a href="{P9}{"/es/" if es else "/"}">{t["prueba_l"]}</a></p></section>
 <section id="cfg" aria-labelledby="h-cfg"><h2 id="h-cfg">{t["cfg_h"]}</h2><p class="lead">{E(t["cfg_p"])}</p>
-<div class="cfg"><form id="alcance" class="form-cfg">{form}<button class="cta" type="submit">{t["cfg_btn"]}</button></form><dl class="cfg-out" aria-live="polite">{salida}</dl></div>
+<div class="cfg"><form id="alcance" class="form-cfg">{form}<button class="cta sec" type="submit">{t["cfg_btn"]}</button></form><dl class="cfg-out" aria-live="polite">{salida}</dl></div>
 <script type="application/json" id="datos-alcance">{json.dumps(datos, ensure_ascii=False).replace("</", "<\\/")}</script></section>
 <section aria-labelledby="h-precios"><h2 id="h-precios">{t["precios_h"]}</h2><div class="planes">{niveles}</div><p class="aviso">{E(t["precios_n"])}</p></section>
 <section aria-labelledby="h-proceso"><h2 id="h-proceso">{t["proceso_h"]}</h2><ol class="pasos">{"".join(f"<li>{E(x)}</li>" for x in t["proceso"])}</ol></section>

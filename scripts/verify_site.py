@@ -20,7 +20,7 @@ from scripts.build_site import HITOS  # noqa: E402
 
 TAGS = ["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22aa", "best-practice"]
 PAGINAS = ("/es/factura-electronica/", "/e-invoicing/", "/", "/es/")
-PUERTO = 4613
+PUERTO = 5124
 
 
 class Q(SimpleHTTPRequestHandler):

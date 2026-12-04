@@ -24,9 +24,9 @@ def ratio(a, b):
     return (la + 0.05) / (lb + 0.05)
 
 
-PARES = {"texto": ("#141a2b", "#f8f7f3"), "apagado": ("#4a5166", "#ffffff"), "apagado en papel": ("#4a5166", "#f8f7f3"), "enlace": ("#2a4fb0", "#f8f7f3"),
+PARES = {"texto": ("#141a2b", "#f4f6f9"), "apagado": ("#4a5166", "#ffffff"), "apagado en papel": ("#4a5166", "#f4f6f9"), "enlace": ("#2a4fb0", "#f4f6f9"),
          "enlace en tarjeta": ("#2a4fb0", "#ffffff"), "botón principal": ("#ffffff", "#2a4fb0"), "peligro": ("#a8321e", "#ffffff"), "estado": ("#141a2b", "#e2e8f7"),
-         "estado pendiente": ("#141a2b", "#f7e2dd"), "tabla cabecera": ("#141a2b", "#eceae3"), "héroe": ("#f2f4fa", "#1d2a4d"), "héroe apagado": ("#c3cbe0", "#1d2a4d"),
+         "estado pendiente": ("#141a2b", "#f7e2dd"), "tabla cabecera": ("#141a2b", "#e7eaf0"), "héroe": ("#f2f4fa", "#1d2a4d"), "héroe apagado": ("#c3cbe0", "#1d2a4d"),
          "hito": ("#f2f4fa", "#24345c"), "hito apagado": ("#c3cbe0", "#24345c"), "hoy": ("#1d2a4d", "#f2b33d"), "botón ámbar": ("#1d2a4d", "#f2b33d"),
          "oscuro texto": ("#eef0f7", "#0e1220"), "oscuro tarjeta": ("#eef0f7", "#161b2c"), "oscuro apagado": ("#bcc3d6", "#161b2c"), "oscuro enlace": ("#9db4ff", "#0e1220"),
          "oscuro enlace tarjeta": ("#9db4ff", "#161b2c"), "oscuro botón": ("#161b2c", "#9db4ff"), "oscuro peligro": ("#ff9f8c", "#161b2c"), "oscuro estado": ("#eef0f7", "#25305a"),

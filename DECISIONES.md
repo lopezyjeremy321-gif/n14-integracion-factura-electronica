@@ -59,3 +59,8 @@
 | E-invoicing maintenance · Standard | US$250/mes | https://www.creem.io/payment/prod_qtu5mmLg9E3nuP02H2srV |
 | E-invoicing maintenance · Complete | US$400/mes | https://www.creem.io/payment/prod_7IlhZ2TqUsndYDbtgDLyOg |
 
+
+## 2026-12-04 · Sin páginas propias para el añadido de entrada ni para el mantenimiento
+
+- El añadido de facturas entrantes solo aparece como extra de un paquete (+US$1,000, +5 días, una frase) y el mantenimiento va ligado a los paquetes. No hay material para una página propia sin inventar, así que siguen dentro de la página principal.
+- Un solo botón principal por página: enlaces de Creem y botón del configurador en estilo secundario (`cta sec`). Se quitan fondos crema, bordes laterales de color y la palabra «reales» como relleno; el H1 dice el servicio.

@@ -4,7 +4,7 @@
 @font-face{font-family:"Mulish";font-weight:700;font-display:swap;src:url(/fonts/Mulish-700.woff2) format("woff2")}
 @font-face{font-family:"Victor Mono";font-weight:400;font-display:swap;src:url(/fonts/VictorMono-400.woff2) format("woff2")}
 /* Capa 1 · primitivos */
-:root{--paper-50:#f8f7f3;--paper-0:#ffffff;--paper-100:#eceae3;--rule-200:#d4d1c6;--ink-950:#141a2b;--ink-600:#4a5166;--navy-900:#1d2a4d;--blue-700:#2a4fb0;
+:root{--paper-50:#f4f6f9;--paper-0:#ffffff;--paper-100:#e7eaf0;--rule-200:#cfd5df;--ink-950:#141a2b;--ink-600:#4a5166;--navy-900:#1d2a4d;--blue-700:#2a4fb0;
 --blue-100:#e2e8f7;--amber-400:#f2b33d;--red-700:#a8321e;--red-100:#f7e2dd;--night-950:#0e1220;--night-900:#161b2c;--night-800:#1f263b;--night-600:#3b4560;--blue-300:#9db4ff;--coral-300:#ff9f8c;
 /* Capa 2 · semántica */
 --bg:var(--paper-50);--surface:var(--paper-0);--surface-2:var(--paper-100);--line:var(--rule-200);--text:var(--ink-950);--muted:var(--ink-600);--accent:var(--blue-700);--accent-soft:var(--blue-100);
@@ -48,7 +48,7 @@ input,select{font:inherit;color:var(--text);background:var(--surface);border:1px
 .tabla{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);font-size:.92rem}.tabla th,.tabla td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
 .tabla th{background:var(--surface-2)}.scroll{overflow-x:auto;max-width:100%}
 .estado{display:inline-block;font:400 .78rem "Victor Mono",monospace;padding:2px 7px;border-radius:4px;white-space:nowrap;background:var(--accent-soft);color:var(--text)}.estado.pend{background:var(--danger-soft)}
-.aviso{border-left:4px solid var(--accent);background:var(--surface);padding:10px 14px;max-width:80ch}
+.aviso{border:1px solid var(--line);border-radius:6px;background:var(--surface);padding:10px 14px;max-width:80ch}
 .pasos{padding-left:22px}.pasos li{margin-bottom:10px;max-width:75ch}
 .no{list-style:none;padding:0}.no li{padding-left:28px;position:relative;margin:8px 0;max-width:75ch}.no li::before{content:"✕";position:absolute;left:4px;color:var(--danger);font-weight:700}
 .si{list-style:none;padding:0}.si li{padding-left:28px;position:relative;margin:8px 0;max-width:75ch}.si li::before{content:"✓";position:absolute;left:4px;color:var(--accent);font-weight:700}
