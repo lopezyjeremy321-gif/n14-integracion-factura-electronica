@@ -32,7 +32,7 @@ El alcance concreto, el precio y el plazo están en el Anexo A (propuesta acepta
 - Código de la integración, en el repositorio del Cliente.
 - Informe de pruebas: facturas probadas, resultado de la validación oficial y errores corregidos.
 - Guía de operación: qué hacer si una factura no valida y cómo actualizar los artefactos.
-- 30 días de garantía de corrección de defectos de la integración entregada. Se refiere solo a defectos del código entregado, no a cambios de normativa ni de alcance.
+- 30 días de corrección de defectos sin costo para la integración entregada. Cubre solo defectos del código entregado, no cambios de normativa ni de alcance.
 
 ## 5. Precio y pago
 - [US$ importe] según el Anexo A: 50 % al aceptar y 50 % a la entrega.
